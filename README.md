@@ -12,6 +12,7 @@ I aim to combine data science with public policy to shape the future of smart ci
 - **[Solar task scheduler](https://github.com/InesBafaluy/solar-energy-task-scheduler)**: tells an off-grid mountain shelter when to run its tasks, based on the next day's sunshine
 
 #### Completed projects
+- **[Together](https://github.com/InesBafaluy/together)**: a matching mechanism that pairs students with compatible late-night journeys home, Market Design project at École Polytechnique ([report](https://inesbafaluy.github.io/reports/together-market-design.pdf))
 - **Turbo roundabouts**: traffic dynamics with the LWR and Cell Transmission models ([report](https://inesbafaluy.github.io/reports/roundabouts-traffic-simulation.pdf))
 - **Urban heat islands in Andorra**: sensor data and Sentinel-2 satellite imagery
 - **Climate change and alpine ecosystems**: population dynamics with PDEs ([report](https://inesbafaluy.github.io/reports/population-dynamics-climate-change.pdf), in French)
